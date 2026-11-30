@@ -1,0 +1,601 @@
+product_id,category,base_price,rating
+P0000,Accessories,251.0,3.8
+P0001,Footwear,4098.0,4.5
+P0002,Home & Kitchen,4544.0,4.0
+P0003,Apparel,1824.0,3.8
+P0004,Apparel,798.0,4.3
+P0005,Beauty,1861.0,4.3
+P0006,Apparel,1014.0,3.8
+P0007,Accessories,552.0,3.7
+P0008,Footwear,3703.0,3.5
+P0009,Accessories,1122.0,3.9
+P0010,Electronics,4379.0,4.1
+P0011,Electronics,3400.0,4.3
+P0012,Accessories,1007.0,4.5
+P0013,Home & Kitchen,852.0,4.2
+P0014,Apparel,2428.0,3.9
+P0015,Sports,4289.0,4.6
+P0016,Footwear,3617.0,4.1
+P0017,Apparel,1650.0,4.1
+P0018,Electronics,6551.0,4.7
+P0019,Home & Kitchen,660.0,4.4
+P0020,Home & Kitchen,1475.0,3.9
+P0021,Accessories,1014.0,4.4
+P0022,Home & Kitchen,1797.0,4.5
+P0023,Apparel,767.0,4.5
+P0024,Footwear,2370.0,4.3
+P0025,Apparel,628.0,4.0
+P0026,Beauty,1623.0,3.9
+P0027,Apparel,832.0,4.4
+P0028,Home & Kitchen,3121.0,4.5
+P0029,Home & Kitchen,3077.0,4.6
+P0030,Accessories,702.0,4.2
+P0031,Apparel,2161.0,4.3
+P0032,Apparel,435.0,4.0
+P0033,Sports,1972.0,4.4
+P0034,Home & Kitchen,1660.0,4.4
+P0035,Electronics,14568.0,4.0
+P0036,Accessories,946.0,4.2
+P0037,Sports,878.0,4.1
+P0038,Footwear,1918.0,4.3
+P0039,Sports,1570.0,3.8
+P0040,Apparel,995.0,4.4
+P0041,Toys,1127.0,4.1
+P0042,Apparel,2530.0,3.8
+P0043,Footwear,1198.0,3.9
+P0044,Apparel,1707.0,4.4
+P0045,Accessories,231.0,4.4
+P0046,Toys,1672.0,4.6
+P0047,Footwear,4047.0,4.3
+P0048,Footwear,897.0,3.8
+P0049,Footwear,4367.0,4.1
+P0050,Apparel,1112.0,4.5
+P0051,Accessories,1818.0,4.3
+P0052,Apparel,2328.0,3.7
+P0053,Toys,1844.0,4.7
+P0054,Toys,283.0,4.0
+P0055,Apparel,1925.0,4.1
+P0056,Home & Kitchen,393.0,3.9
+P0057,Toys,586.0,4.1
+P0058,Sports,4426.0,4.3
+P0059,Beauty,1084.0,3.9
+P0060,Apparel,875.0,3.9
+P0061,Apparel,2181.0,4.6
+P0062,Accessories,581.0,4.6
+P0063,Electronics,943.0,4.1
+P0064,Beauty,1189.0,4.2
+P0065,Beauty,1666.0,4.1
+P0066,Electronics,12672.0,4.0
+P0067,Apparel,533.0,4.0
+P0068,Electronics,20817.0,4.3
+P0069,Sports,2421.0,3.7
+P0070,Footwear,675.0,3.6
+P0071,Apparel,2035.0,3.8
+P0072,Toys,594.0,4.3
+P0073,Beauty,766.0,4.3
+P0074,Home & Kitchen,303.0,4.1
+P0075,Accessories,1291.0,3.8
+P0076,Electronics,9479.0,3.8
+P0077,Toys,2744.0,4.7
+P0078,Sports,502.0,4.1
+P0079,Footwear,1441.0,4.3
+P0080,Electronics,5428.0,4.4
+P0081,Footwear,921.0,3.6
+P0082,Beauty,983.0,4.5
+P0083,Home & Kitchen,4125.0,4.5
+P0084,Home & Kitchen,2187.0,4.2
+P0085,Toys,2788.0,4.5
+P0086,Electronics,16909.0,4.7
+P0087,Accessories,552.0,4.3
+P0088,Beauty,973.0,4.1
+P0089,Home & Kitchen,2225.0,4.1
+P0090,Apparel,920.0,3.8
+P0091,Beauty,1109.0,4.5
+P0092,Beauty,679.0,4.0
+P0093,Apparel,1156.0,3.7
+P0094,Accessories,470.0,4.0
+P0095,Electronics,16966.0,4.2
+P0096,Footwear,2133.0,4.4
+P0097,Accessories,584.0,4.5
+P0098,Footwear,800.0,3.9
+P0099,Home & Kitchen,403.0,4.2
+P0100,Home & Kitchen,6117.0,4.3
+P0101,Apparel,1342.0,3.9
+P0102,Electronics,19881.0,4.2
+P0103,Apparel,620.0,4.6
+P0104,Apparel,867.0,4.0
+P0105,Beauty,216.0,4.1
+P0106,Apparel,1989.0,4.1
+P0107,Toys,3106.0,3.9
+P0108,Electronics,6971.0,4.4
+P0109,Footwear,2238.0,4.0
+P0110,Sports,2102.0,4.3
+P0111,Electronics,15865.0,4.1
+P0112,Home & Kitchen,1274.0,4.3
+P0113,Beauty,411.0,4.1
+P0114,Sports,5515.0,3.9
+P0115,Apparel,576.0,4.2
+P0116,Apparel,412.0,3.6
+P0117,Toys,295.0,3.9
+P0118,Apparel,879.0,4.4
+P0119,Beauty,438.0,4.3
+P0120,Home & Kitchen,1984.0,4.0
+P0121,Home & Kitchen,1169.0,4.0
+P0122,Accessories,473.0,4.0
+P0123,Toys,256.0,4.6
+P0124,Apparel,2856.0,4.5
+P0125,Home & Kitchen,304.0,4.4
+P0126,Beauty,747.0,4.0
+P0127,Footwear,4335.0,4.3
+P0128,Sports,716.0,4.6
+P0129,Electronics,1368.0,4.2
+P0130,Apparel,491.0,3.8
+P0131,Sports,5537.0,4.2
+P0132,Toys,494.0,4.5
+P0133,Apparel,2293.0,4.5
+P0134,Accessories,2109.0,4.5
+P0135,Apparel,1379.0,3.9
+P0136,Apparel,2555.0,3.7
+P0137,Footwear,857.0,3.9
+P0138,Sports,1010.0,4.3
+P0139,Apparel,2446.0,4.1
+P0140,Apparel,1149.0,4.0
+P0141,Beauty,1018.0,4.0
+P0142,Electronics,1057.0,4.4
+P0143,Apparel,1103.0,4.0
+P0144,Apparel,716.0,3.7
+P0145,Accessories,1114.0,4.0
+P0146,Home & Kitchen,1217.0,4.5
+P0147,Accessories,1286.0,3.8
+P0148,Apparel,1435.0,3.7
+P0149,Electronics,1714.0,4.4
+P0150,Accessories,274.0,3.9
+P0151,Footwear,4027.0,4.2
+P0152,Apparel,2577.0,4.5
+P0153,Electronics,2542.0,4.4
+P0154,Footwear,1338.0,4.2
+P0155,Apparel,738.0,3.6
+P0156,Toys,319.0,4.5
+P0157,Electronics,1189.0,4.3
+P0158,Home & Kitchen,4470.0,4.4
+P0159,Apparel,849.0,3.8
+P0160,Home & Kitchen,5482.0,4.2
+P0161,Home & Kitchen,1074.0,4.5
+P0162,Toys,440.0,4.2
+P0163,Electronics,1290.0,3.9
+P0164,Accessories,546.0,4.3
+P0165,Footwear,1229.0,4.2
+P0166,Home & Kitchen,3787.0,4.5
+P0167,Toys,280.0,4.5
+P0168,Home & Kitchen,476.0,4.3
+P0169,Beauty,469.0,4.5
+P0170,Sports,849.0,4.3
+P0171,Toys,347.0,4.0
+P0172,Apparel,1309.0,3.9
+P0173,Apparel,1586.0,4.3
+P0174,Home & Kitchen,2123.0,4.4
+P0175,Toys,2030.0,4.6
+P0176,Electronics,1175.0,4.3
+P0177,Footwear,2934.0,3.7
+P0178,Home & Kitchen,687.0,3.9
+P0179,Apparel,1195.0,4.0
+P0180,Apparel,1462.0,4.2
+P0181,Apparel,1434.0,3.9
+P0182,Apparel,1818.0,4.3
+P0183,Beauty,269.0,4.1
+P0184,Footwear,1134.0,4.4
+P0185,Apparel,704.0,3.6
+P0186,Home & Kitchen,467.0,3.7
+P0187,Footwear,1408.0,4.3
+P0188,Electronics,4020.0,4.6
+P0189,Footwear,663.0,4.0
+P0190,Apparel,1897.0,4.3
+P0191,Beauty,1423.0,4.1
+P0192,Apparel,1025.0,4.3
+P0193,Apparel,501.0,4.4
+P0194,Apparel,682.0,3.7
+P0195,Footwear,3041.0,4.2
+P0196,Apparel,2335.0,4.5
+P0197,Footwear,1082.0,4.1
+P0198,Footwear,4990.0,3.7
+P0199,Apparel,965.0,4.5
+P0200,Sports,645.0,4.5
+P0201,Footwear,1687.0,4.4
+P0202,Apparel,1328.0,4.3
+P0203,Home & Kitchen,3421.0,3.8
+P0204,Apparel,1347.0,4.5
+P0205,Accessories,2236.0,4.6
+P0206,Apparel,1400.0,4.2
+P0207,Electronics,5644.0,4.3
+P0208,Toys,1255.0,3.8
+P0209,Apparel,423.0,4.2
+P0210,Apparel,686.0,3.9
+P0211,Home & Kitchen,550.0,4.4
+P0212,Toys,3184.0,4.4
+P0213,Electronics,20850.0,4.6
+P0214,Beauty,329.0,4.0
+P0215,Apparel,550.0,3.7
+P0216,Beauty,764.0,4.2
+P0217,Footwear,4156.0,4.1
+P0218,Home & Kitchen,929.0,4.6
+P0219,Apparel,2712.0,4.4
+P0220,Home & Kitchen,3629.0,4.6
+P0221,Apparel,1270.0,4.5
+P0222,Beauty,231.0,4.4
+P0223,Accessories,710.0,3.6
+P0224,Sports,619.0,3.7
+P0225,Toys,542.0,3.8
+P0226,Electronics,3672.0,4.5
+P0227,Beauty,820.0,4.5
+P0228,Apparel,373.0,4.4
+P0229,Sports,718.0,4.0
+P0230,Home & Kitchen,1525.0,4.5
+P0231,Electronics,24846.0,4.5
+P0232,Electronics,10163.0,4.3
+P0233,Accessories,1072.0,3.7
+P0234,Accessories,393.0,4.6
+P0235,Accessories,2373.0,3.9
+P0236,Home & Kitchen,639.0,3.9
+P0237,Electronics,4508.0,4.0
+P0238,Toys,1382.0,3.9
+P0239,Home & Kitchen,415.0,3.9
+P0240,Home & Kitchen,3470.0,4.0
+P0241,Home & Kitchen,1319.0,4.3
+P0242,Home & Kitchen,3593.0,4.0
+P0243,Beauty,1075.0,4.2
+P0244,Home & Kitchen,2281.0,4.1
+P0245,Sports,4998.0,4.6
+P0246,Sports,3421.0,4.5
+P0247,Electronics,1415.0,4.4
+P0248,Apparel,535.0,3.9
+P0249,Home & Kitchen,1555.0,4.4
+P0250,Home & Kitchen,2908.0,4.5
+P0251,Home & Kitchen,1744.0,4.5
+P0252,Sports,4539.0,4.5
+P0253,Apparel,572.0,4.1
+P0254,Footwear,2857.0,4.5
+P0255,Sports,514.0,4.0
+P0256,Toys,615.0,4.1
+P0257,Electronics,13622.0,3.8
+P0258,Apparel,756.0,4.3
+P0259,Electronics,3477.0,3.9
+P0260,Electronics,6854.0,4.3
+P0261,Home & Kitchen,6609.0,4.4
+P0262,Footwear,4855.0,3.7
+P0263,Footwear,3014.0,4.1
+P0264,Beauty,1030.0,4.3
+P0265,Home & Kitchen,584.0,3.7
+P0266,Beauty,1377.0,4.6
+P0267,Electronics,1543.0,4.4
+P0268,Footwear,2866.0,4.1
+P0269,Footwear,1174.0,4.4
+P0270,Toys,1360.0,4.4
+P0271,Electronics,7862.0,4.4
+P0272,Home & Kitchen,472.0,4.5
+P0273,Home & Kitchen,736.0,4.5
+P0274,Sports,4602.0,4.3
+P0275,Electronics,6574.0,3.9
+P0276,Electronics,3835.0,4.4
+P0277,Sports,612.0,3.8
+P0278,Apparel,2957.0,3.9
+P0279,Home & Kitchen,901.0,3.9
+P0280,Electronics,7704.0,4.2
+P0281,Toys,2011.0,4.3
+P0282,Beauty,206.0,4.3
+P0283,Apparel,393.0,4.4
+P0284,Accessories,265.0,3.8
+P0285,Beauty,575.0,4.1
+P0286,Home & Kitchen,1637.0,4.1
+P0287,Apparel,2708.0,3.7
+P0288,Apparel,1207.0,4.3
+P0289,Home & Kitchen,447.0,4.3
+P0290,Electronics,15917.0,4.5
+P0291,Sports,5106.0,4.3
+P0292,Footwear,1382.0,4.4
+P0293,Home & Kitchen,609.0,4.2
+P0294,Footwear,3041.0,4.4
+P0295,Home & Kitchen,5380.0,3.8
+P0296,Apparel,1664.0,3.8
+P0297,Electronics,11993.0,4.4
+P0298,Apparel,516.0,4.4
+P0299,Home & Kitchen,1282.0,4.2
+P0300,Footwear,4705.0,4.2
+P0301,Accessories,882.0,3.6
+P0302,Apparel,536.0,3.6
+P0303,Home & Kitchen,855.0,4.0
+P0304,Home & Kitchen,1592.0,4.3
+P0305,Apparel,513.0,4.2
+P0306,Apparel,2509.0,3.8
+P0307,Footwear,2425.0,3.5
+P0308,Home & Kitchen,1596.0,4.4
+P0309,Toys,272.0,4.1
+P0310,Apparel,2307.0,3.8
+P0311,Beauty,1055.0,4.5
+P0312,Beauty,290.0,4.6
+P0313,Beauty,679.0,4.0
+P0314,Home & Kitchen,5966.0,4.1
+P0315,Toys,1784.0,4.0
+P0316,Home & Kitchen,461.0,4.4
+P0317,Accessories,1095.0,3.9
+P0318,Footwear,2918.0,4.0
+P0319,Accessories,481.0,4.4
+P0320,Toys,1271.0,4.3
+P0321,Sports,3412.0,4.2
+P0322,Footwear,4388.0,4.3
+P0323,Sports,1216.0,4.1
+P0324,Apparel,2736.0,4.5
+P0325,Beauty,309.0,4.1
+P0326,Footwear,1298.0,4.4
+P0327,Beauty,1691.0,4.6
+P0328,Electronics,2249.0,4.6
+P0329,Apparel,375.0,4.0
+P0330,Apparel,786.0,4.1
+P0331,Apparel,1166.0,3.8
+P0332,Electronics,1775.0,4.5
+P0333,Sports,603.0,4.1
+P0334,Beauty,310.0,4.2
+P0335,Accessories,401.0,4.3
+P0336,Accessories,631.0,3.9
+P0337,Electronics,14268.0,3.9
+P0338,Home & Kitchen,3350.0,3.9
+P0339,Home & Kitchen,5405.0,3.7
+P0340,Apparel,1156.0,4.2
+P0341,Home & Kitchen,1846.0,4.4
+P0342,Beauty,258.0,4.3
+P0343,Home & Kitchen,4555.0,4.5
+P0344,Accessories,702.0,4.2
+P0345,Apparel,1805.0,4.4
+P0346,Accessories,1883.0,4.4
+P0347,Apparel,851.0,4.2
+P0348,Sports,1660.0,3.8
+P0349,Footwear,3424.0,4.1
+P0350,Electronics,1090.0,4.4
+P0351,Electronics,2305.0,3.9
+P0352,Footwear,2170.0,4.2
+P0353,Electronics,5021.0,3.8
+P0354,Apparel,1207.0,3.6
+P0355,Home & Kitchen,5550.0,3.9
+P0356,Sports,4353.0,3.7
+P0357,Footwear,736.0,4.0
+P0358,Home & Kitchen,3270.0,4.5
+P0359,Sports,1823.0,4.0
+P0360,Electronics,1043.0,4.3
+P0361,Accessories,521.0,4.5
+P0362,Electronics,4437.0,4.5
+P0363,Electronics,15091.0,3.9
+P0364,Apparel,901.0,4.5
+P0365,Apparel,870.0,4.2
+P0366,Home & Kitchen,4691.0,3.9
+P0367,Accessories,1914.0,4.0
+P0368,Apparel,1250.0,3.9
+P0369,Sports,1851.0,3.7
+P0370,Footwear,688.0,3.9
+P0371,Electronics,2738.0,4.4
+P0372,Sports,548.0,3.9
+P0373,Sports,840.0,4.1
+P0374,Home & Kitchen,651.0,3.8
+P0375,Footwear,2128.0,4.2
+P0376,Apparel,1524.0,3.9
+P0377,Footwear,3671.0,4.1
+P0378,Accessories,943.0,3.8
+P0379,Footwear,1001.0,4.0
+P0380,Beauty,344.0,4.5
+P0381,Apparel,678.0,3.8
+P0382,Electronics,1488.0,3.9
+P0383,Footwear,1523.0,3.5
+P0384,Home & Kitchen,1653.0,4.0
+P0385,Home & Kitchen,1707.0,4.5
+P0386,Toys,2475.0,4.3
+P0387,Sports,1411.0,4.3
+P0388,Beauty,1674.0,4.3
+P0389,Apparel,432.0,4.4
+P0390,Sports,512.0,4.4
+P0391,Sports,616.0,3.8
+P0392,Sports,3486.0,4.3
+P0393,Electronics,5824.0,4.5
+P0394,Apparel,2178.0,4.1
+P0395,Accessories,2476.0,4.0
+P0396,Electronics,1590.0,4.6
+P0397,Footwear,1447.0,4.4
+P0398,Electronics,1102.0,3.9
+P0399,Home & Kitchen,339.0,4.2
+P0400,Footwear,3499.0,3.9
+P0401,Beauty,245.0,4.2
+P0402,Beauty,444.0,4.5
+P0403,Home & Kitchen,2337.0,3.8
+P0404,Apparel,862.0,4.2
+P0405,Toys,494.0,4.2
+P0406,Electronics,6919.0,4.2
+P0407,Electronics,996.0,4.0
+P0408,Electronics,11873.0,4.0
+P0409,Electronics,13635.0,4.2
+P0410,Beauty,593.0,4.6
+P0411,Apparel,796.0,3.8
+P0412,Sports,648.0,4.3
+P0413,Apparel,959.0,4.4
+P0414,Toys,835.0,4.2
+P0415,Home & Kitchen,767.0,3.9
+P0416,Apparel,2082.0,3.7
+P0417,Home & Kitchen,5141.0,3.7
+P0418,Footwear,1814.0,3.6
+P0419,Toys,1954.0,4.0
+P0420,Accessories,833.0,4.5
+P0421,Home & Kitchen,2316.0,3.9
+P0422,Electronics,12714.0,4.2
+P0423,Toys,258.0,4.2
+P0424,Beauty,1297.0,4.3
+P0425,Home & Kitchen,3268.0,4.3
+P0426,Electronics,4108.0,4.1
+P0427,Footwear,2798.0,3.9
+P0428,Beauty,295.0,4.2
+P0429,Home & Kitchen,4747.0,4.0
+P0430,Sports,895.0,3.8
+P0431,Home & Kitchen,356.0,4.6
+P0432,Home & Kitchen,1624.0,4.4
+P0433,Electronics,11751.0,4.1
+P0434,Accessories,1502.0,4.6
+P0435,Electronics,10592.0,4.4
+P0436,Sports,1462.0,4.5
+P0437,Footwear,723.0,4.2
+P0438,Beauty,459.0,4.4
+P0439,Sports,4597.0,4.2
+P0440,Accessories,212.0,4.3
+P0441,Footwear,4300.0,4.1
+P0442,Beauty,1452.0,4.6
+P0443,Apparel,2225.0,3.9
+P0444,Apparel,968.0,4.4
+P0445,Accessories,1992.0,3.7
+P0446,Accessories,315.0,3.9
+P0447,Apparel,1830.0,4.5
+P0448,Toys,1154.0,3.9
+P0449,Electronics,2468.0,4.6
+P0450,Sports,1184.0,3.8
+P0451,Accessories,427.0,4.4
+P0452,Sports,1702.0,3.9
+P0453,Accessories,439.0,4.6
+P0454,Toys,780.0,4.2
+P0455,Home & Kitchen,484.0,4.0
+P0456,Apparel,2013.0,4.4
+P0457,Electronics,3826.0,4.6
+P0458,Accessories,521.0,4.5
+P0459,Apparel,374.0,3.9
+P0460,Toys,2386.0,4.6
+P0461,Apparel,1776.0,4.3
+P0462,Sports,3792.0,4.3
+P0463,Electronics,2094.0,4.2
+P0464,Sports,2580.0,4.2
+P0465,Toys,2583.0,4.2
+P0466,Electronics,1625.0,4.0
+P0467,Beauty,1401.0,3.9
+P0468,Apparel,2263.0,3.7
+P0469,Accessories,536.0,4.4
+P0470,Accessories,558.0,4.4
+P0471,Footwear,741.0,4.0
+P0472,Apparel,1222.0,4.5
+P0473,Electronics,1227.0,4.1
+P0474,Apparel,1441.0,4.6
+P0475,Accessories,1702.0,4.4
+P0476,Footwear,1795.0,4.1
+P0477,Toys,2408.0,4.6
+P0478,Toys,2075.0,4.5
+P0479,Sports,4447.0,3.8
+P0480,Home & Kitchen,752.0,4.6
+P0481,Footwear,1903.0,3.7
+P0482,Accessories,711.0,4.2
+P0483,Beauty,1345.0,4.6
+P0484,Toys,284.0,4.2
+P0485,Electronics,963.0,4.6
+P0486,Apparel,507.0,4.2
+P0487,Toys,1125.0,4.4
+P0488,Accessories,828.0,4.3
+P0489,Apparel,1342.0,3.7
+P0490,Beauty,464.0,4.4
+P0491,Apparel,702.0,4.4
+P0492,Home & Kitchen,815.0,4.4
+P0493,Electronics,1464.0,4.5
+P0494,Electronics,1655.0,4.3
+P0495,Footwear,1182.0,4.1
+P0496,Footwear,941.0,4.3
+P0497,Electronics,6055.0,4.7
+P0498,Footwear,2712.0,4.1
+P0499,Electronics,14164.0,4.0
+P0500,Home & Kitchen,2198.0,4.1
+P0501,Beauty,1107.0,3.9
+P0502,Beauty,534.0,4.5
+P0503,Footwear,1592.0,3.7
+P0504,Apparel,948.0,4.4
+P0505,Accessories,336.0,4.0
+P0506,Sports,5857.0,4.5
+P0507,Toys,272.0,4.3
+P0508,Toys,296.0,4.6
+P0509,Home & Kitchen,1203.0,4.1
+P0510,Sports,984.0,4.2
+P0511,Electronics,1456.0,4.5
+P0512,Accessories,690.0,4.2
+P0513,Toys,2297.0,4.0
+P0514,Accessories,310.0,4.0
+P0515,Electronics,12276.0,3.9
+P0516,Electronics,12651.0,4.3
+P0517,Footwear,1973.0,4.1
+P0518,Electronics,1084.0,4.0
+P0519,Accessories,1345.0,4.0
+P0520,Beauty,725.0,4.8
+P0521,Footwear,661.0,3.9
+P0522,Beauty,458.0,4.0
+P0523,Electronics,21226.0,4.7
+P0524,Home & Kitchen,798.0,4.6
+P0525,Electronics,1011.0,4.7
+P0526,Home & Kitchen,4172.0,3.9
+P0527,Beauty,794.0,4.6
+P0528,Beauty,416.0,4.2
+P0529,Accessories,977.0,3.7
+P0530,Electronics,1332.0,4.0
+P0531,Beauty,1100.0,4.2
+P0532,Apparel,1039.0,3.8
+P0533,Electronics,1714.0,4.4
+P0534,Home & Kitchen,421.0,4.3
+P0535,Beauty,502.0,4.5
+P0536,Sports,1289.0,4.5
+P0537,Footwear,674.0,4.4
+P0538,Sports,973.0,3.7
+P0539,Footwear,1975.0,3.7
+P0540,Home & Kitchen,1272.0,4.4
+P0541,Accessories,1475.0,4.2
+P0542,Beauty,1900.0,4.3
+P0543,Sports,550.0,4.4
+P0544,Accessories,348.0,3.8
+P0545,Footwear,695.0,3.8
+P0546,Toys,590.0,4.1
+P0547,Toys,1194.0,4.5
+P0548,Electronics,20326.0,3.9
+P0549,Apparel,482.0,4.2
+P0550,Footwear,738.0,3.9
+P0551,Accessories,966.0,4.4
+P0552,Toys,443.0,4.4
+P0553,Accessories,1020.0,4.5
+P0554,Electronics,2552.0,4.5
+P0555,Apparel,1759.0,3.8
+P0556,Home & Kitchen,2120.0,4.3
+P0557,Electronics,2239.0,4.2
+P0558,Apparel,891.0,4.4
+P0559,Apparel,350.0,4.1
+P0560,Apparel,519.0,4.2
+P0561,Apparel,1508.0,4.1
+P0562,Accessories,784.0,3.9
+P0563,Electronics,2548.0,4.5
+P0564,Electronics,1393.0,4.5
+P0565,Home & Kitchen,2358.0,4.5
+P0566,Toys,495.0,4.3
+P0567,Accessories,220.0,4.5
+P0568,Beauty,945.0,4.5
+P0569,Accessories,1271.0,3.9
+P0570,Beauty,801.0,4.6
+P0571,Beauty,245.0,4.8
+P0572,Electronics,17450.0,4.7
+P0573,Home & Kitchen,3825.0,4.0
+P0574,Electronics,6218.0,3.9
+P0575,Electronics,11038.0,3.9
+P0576,Footwear,3768.0,3.7
+P0577,Footwear,842.0,3.6
+P0578,Electronics,9574.0,4.0
+P0579,Home & Kitchen,558.0,3.9
+P0580,Electronics,2485.0,4.6
+P0581,Apparel,994.0,3.9
+P0582,Footwear,860.0,3.5
+P0583,Electronics,3026.0,3.9
+P0584,Beauty,212.0,4.0
+P0585,Footwear,1177.0,4.3
+P0586,Apparel,403.0,4.3
+P0587,Apparel,1326.0,4.5
+P0588,Electronics,1658.0,4.5
+P0589,Apparel,2243.0,4.6
+P0590,Electronics,13226.0,3.9
+P0591,Home & Kitchen,5924.0,4.4
+P0592,Toys,436.0,3.9
+P0593,Beauty,1726.0,4.0
+P0594,Apparel,1857.0,4.0
+P0595,Electronics,9978.0,3.9
+P0596,Accessories,1246.0,4.1
+P0597,Footwear,4047.0,3.7
+P0598,Toys,332.0,4.0
+P0599,Home & Kitchen,383.0,4.6
